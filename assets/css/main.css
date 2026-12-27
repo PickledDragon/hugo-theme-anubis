@@ -30,8 +30,9 @@
 {{ end }}
 
 /* Basic */
+@import url('https://fonts.googleapis.com/css?family=Montserrat&display=swap');
 html {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: Montserrat, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     /* 1 */
     -ms-text-size-adjust: 100%;
     /* 2 */
@@ -179,7 +180,7 @@ pre code, pre kbd {
 /* Styles */
 
 blockquote {
-    border-left: 2px solid var(--bq-color);
+    border-left: 4px solid var(--bq-color);
     padding: 0.1em 1em;
     margin-left: 0.75em;
 }
