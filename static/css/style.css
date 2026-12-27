@@ -114,7 +114,7 @@ kbd {
 /* Styles */
 
 blockquote {
-    border-left: 2px solid #cccccc;
+    border-left: 5px solid #cccccc;
     padding: 0.1em 1em;
     margin-left: 0.75em;
 }
@@ -262,6 +262,10 @@ article img {
     display: block;
     height: auto;
     margin: 0 auto .5em;
+}
+
+article.post figcaption {
+    font-size: 0.75em;
 }
 
 .read-more {
